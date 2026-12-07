@@ -80,3 +80,9 @@ export function getMailCollection() {
   if (!app) return null;
   return getFirestore(app).collection("mail");
 }
+
+export function getUsersCollection() {
+  const app = getFirebaseApp();
+  if (!app) return null;
+  return getFirestore(app).collection("users");
+}
