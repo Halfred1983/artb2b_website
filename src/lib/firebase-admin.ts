@@ -63,6 +63,12 @@ function getFirebaseApp() {
   });
 }
 
+export function getFirestoreDb() {
+  const app = getFirebaseApp();
+  if (!app) return null;
+  return getFirestore(app);
+}
+
 export function getLeadsCollection() {
   const app = getFirebaseApp();
   if (!app) return null;
